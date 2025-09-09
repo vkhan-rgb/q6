@@ -1,0 +1,27 @@
+{
+  "errorMessage": "Bad request - please check your parameters",
+  "errorDescription": "Expected number, received string",
+  "errorDetails": {
+    "rawErrorMessage": [
+      "400 - \"{\\\"message\\\":\\\"Validation error\\\",\\\"error\\\":\\\"[\\\\n  {\\\\n    \\\\\\\"code\\\\\\\": \\\\\\\"invalid_type\\\\\\\",\\\\n    \\\\\\\"expected\\\\\\\": \\\\\\\"number\\\\\\\",\\\\n    \\\\\\\"received\\\\\\\": \\\\\\\"string\\\\\\\",\\\\n    \\\\\\\"path\\\\\\\": [\\\\n      \\\\\\\"logoSize\\\\\\\"\\\\n    ],\\\\n    \\\\\\\"message\\\\\\\": \\\\\\\"Expected number, received string\\\\\\\"\\\\n  }\\\\n]\\\",\\\"details\\\":[{\\\"code\\\":\\\"invalid_type\\\",\\\"expected\\\":\\\"number\\\",\\\"received\\\":\\\"string\\\",\\\"path\\\":[\\\"logoSize\\\"],\\\"message\\\":\\\"Expected number, received string\\\"}]}\""
+    ],
+    "httpCode": "400"
+  },
+  "n8nDetails": {
+    "nodeName": "HTTP Request1",
+    "nodeType": "n8n-nodes-base.httpRequest",
+    "nodeVersion": 4.2,
+    "itemIndex": 0,
+    "time": "08.09.2025, 15:30:43",
+    "n8nVersion": "1.106.3 (Self Hosted)",
+    "binaryDataMode": "default",
+    "stackTrace": [
+      "NodeApiError: Bad request - please check your parameters",
+      "    at ExecuteContext.execute (C:\\Users\\AIVA\\AppData\\Local\\nvm\\v20.19.4\\node_modules\\n8n\\node_modules\\n8n-nodes-base\\nodes\\HttpRequest\\V3\\HttpRequestV3.node.ts:780:15)",
+      "    at processTicksAndRejections (node:internal/process/task_queues:95:5)",
+      "    at WorkflowExecute.runNode (C:\\Users\\AIVA\\AppData\\Local\\nvm\\v20.19.4\\node_modules\\n8n\\node_modules\\n8n-core\\src\\execution-engine\\workflow-execute.ts:1212:9)",
+      "    at C:\\Users\\AIVA\\AppData\\Local\\nvm\\v20.19.4\\node_modules\\n8n\\node_modules\\n8n-core\\src\\execution-engine\\workflow-execute.ts:1582:27",
+      "    at C:\\Users\\AIVA\\AppData\\Local\\nvm\\v20.19.4\\node_modules\\n8n\\node_modules\\n8n-core\\src\\execution-engine\\workflow-execute.ts:2158:11"
+    ]
+  }
+}
